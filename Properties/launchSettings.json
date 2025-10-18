@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Brotal.MusicTagger": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

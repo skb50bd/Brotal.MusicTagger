@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Brotal.MusicTagger", "Brotal.MusicTagger.csproj", "{0742A637-FBE3-48C4-E04D-1AEEBA9226B0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0742A637-FBE3-48C4-E04D-1AEEBA9226B0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0742A637-FBE3-48C4-E04D-1AEEBA9226B0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0742A637-FBE3-48C4-E04D-1AEEBA9226B0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0742A637-FBE3-48C4-E04D-1AEEBA9226B0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F1C7B25C-D6DF-40B0-A158-4AE051D89971}
+	EndGlobalSection
+EndGlobal
